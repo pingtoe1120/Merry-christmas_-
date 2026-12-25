@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Merry Christmas · 星河聖誕夜</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ctext y='32' font-size='34' fill='pink'%3E❄%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/three.min.js"></script>
+<script defer src="config.js"></script>
+<script defer src="js/music.js"></script>
+<script defer src="js/galaxy.js"></script>
+<script defer src="js/tree.js"></script>
+<script defer src="js/hands.js"></script>
+<script defer src="js/opening.js"></script>
+<script defer src="js/effects.js"></script>
+<script defer src="js/media.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body data-mode="wish">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<g id="branch"><path d="M0 0V-20m-4 4 4 4 4-4m-10 6 6 6 6-6"/><circle cy="-22" r="1"/></g>
+<symbol id="flake" viewBox="-24 -24 48 48"><use href="#branch"/><use href="#branch" transform="rotate(60)"/><use href="#branch" transform="rotate(120)"/><use href="#branch" transform="rotate(180)"/><use href="#branch" transform="rotate(240)"/><use href="#branch" transform="rotate(300)"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 10l5 5m0-5-5 5"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="less" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="m5 6 6 6-6 6m8-12 6 6-6 6"/></symbol>
+<symbol id="magic" viewBox="0 0 24 24"><path d="m14 8 2 2L5 21l-2-2zM7 2v6M4 5h6m8-3v4m-2-2h4m-1 9v6m-3-3h6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<linearGradient id="velvet" x2=".94" y2="1"><stop stop-color="#ffb4c5"/><stop offset=".28" stop-color="#df728c"/><stop offset=".76" stop-color="#ab3456"/><stop offset="1" stop-color="#76213e"/></linearGradient>
+<linearGradient id="porcelain" x2=".8" y2="1"><stop stop-color="#fffdf3"/><stop offset=".52" stop-color="#ffe9d3"/><stop offset=".9" stop-color="#e8afa1"/><stop offset="1" stop-color="#c78380"/></linearGradient>
+<linearGradient id="goldSatin"><stop stop-color="#9e5e35"/><stop offset=".13" stop-color="#ffda92"/><stop offset=".36" stop-color="#fff9da"/><stop offset=".64" stop-color="#f6bf75"/><stop offset=".89" stop-color="#b97845"/><stop offset="1" stop-color="#ffe6ae"/></linearGradient>
+<linearGradient id="pinkSatin"><stop stop-color="#80193f"/><stop offset=".17" stop-color="#d04b69"/><stop offset=".38" stop-color="#ff9fa6"/><stop offset=".63" stop-color="#e5577b"/><stop offset=".9" stop-color="#8e224d"/><stop offset="1" stop-color="#f38498"/></linearGradient>
+<linearGradient id="silkSheen" x2=".36" y2="1"><stop stop-color="#fff9df" stop-opacity=".92"/><stop offset=".33" stop-color="#ffe4bf" stop-opacity=".18"/><stop offset=".62" stop-color="#613239" stop-opacity=".48"/><stop offset="1" stop-color="#fff5d5" stop-opacity=".45"/></linearGradient>
+<linearGradient id="rim" x2=".07" y2="1"><stop stop-color="#5b132f" stop-opacity=".58"/><stop offset=".5" stop-color="#5b132f" stop-opacity=".13"/><stop offset="1" stop-color="#5b132f" stop-opacity="0"/></linearGradient>
+<pattern id="brocade" width="25" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(5)">
+  <path d="M6 1Q6 6 10 6Q6 6 6 11Q6 6 2 6Q6 6 6 1" fill="#fff5c7"/><circle cx="18" cy="17" r="1" fill="#ffdd97"/>
+</pattern>
+<g id="wrap" stroke="none">
+  <path d="M22 79L135 89V192L22 180Z" fill="var(--paper)"/>
+  <path d="M135 89L178 78V178L135 192Z" fill="var(--side-paper)"/>
+  <path d="M22 79L135 89L178 78V178L135 192L22 180Z" fill="url(#brocade)" opacity=".54"/>
+  <path d="M65 86L88 88V187L65 185Z M151 87L162 83V183L151 187Z" fill="var(--silk)"/>
+  <path d="M22 90L135 101L178 88V116L135 130L22 117Z" fill="url(#rim)"/>
+  <path d="M22 93V180L135 192V104" fill="none" stroke="#ffe1c4" stroke-width="1.25" opacity=".6"/>
+</g>
+<g id="loop" stroke="none">
+  <path d="M98 61C76 53 27 50 35 30C39 19 51 9 60 12Q85 18 102 54Z" fill="var(--silk)"/>
+  <path d="M98 61C76 53 27 50 35 30C39 19 51 9 60 12Q85 18 102 54Z" fill="url(#silkSheen)"/>
+  <path d="M94 56C60 30 42 25 39 33S61 52 94 56" fill="var(--knot)"/>
+  <path d="M97 55Q54 40 39 33Q42 45 97 59Z" fill="var(--silk)"/>
+  <path d="M38 28Q57 -9 96 46" fill="none" stroke="#fff1d4" stroke-width="1.6" opacity=".86"/>
+</g>
+<g id="lid" stroke="none">
+  <path d="M17 71L66 56L183 65L136 82Z" fill="var(--lid)"/>
+  <path d="M17 71L136 82V104L17 92Z" fill="var(--paper)"/>
+  <path d="M136 82L183 65V87L136 104Z" fill="var(--side-paper)"/>
+  <path d="M17 71L136 82L183 65M18 90L136 102L182 86" fill="none" stroke="#fff0ca" stroke-width="1.4" opacity=".83"/>
+  <path d="M64 97V75L113 60L136 62L87 77V99ZM151 99V76L31 67L44 63L164 72V94Z" fill="var(--silk)"/>
+  <path d="M98 56C110 55 135 56 143 75L131 73L126 82C124 71 109 62 98 63Z" fill="var(--silk)"/>
+  <path d="M100 54Q51 54 45 99L57 91L64 100Q63 72 103 62Z" fill="var(--silk)"/>
+  <use href="#loop"/><use href="#loop" transform="translate(200 0) scale(-1 1) rotate(6 100 54)"/>
+  <rect x="90" y="48" width="21" height="17" rx="6" fill="var(--silk)" transform="rotate(-8 100 56)"/>
+  <path d="M94 49L105 47" stroke="#fff1cd" stroke-width="1.7"/>
+</g>
+<g id="giftTag">
+  <path d="M100 60Q131 76 114 109" fill="none" stroke="#a55e44" stroke-width="2.5"/>
+  <path d="M100 60Q129 76 114 109" fill="none" stroke="#ffe9b1" stroke-width="1.6"/>
+  <g transform="rotate(10 114 109)" stroke="#d4a271" stroke-width="1">
+    <path d="M94 108L103 99H125L134 108V148H94Z" fill="#663423" opacity=".3" transform="translate(1 3)"/>
+    <path d="M94 108L103 99H125L134 108V148H94Z" fill="#fff6df"/>
+    <circle cx="114" cy="105" r="2.7" fill="#a95643"/>
+  </g>
+</g>
+</defs></svg>
+<button id="turnPhone" hidden>
+  <svg viewBox="0 0 128 110" aria-hidden="true">
+    <g class="handset">
+      <rect x="42" y="14" width="44" height="80" rx="8"/>
+      <path d="M59 20h10M58 87h12"/>
+      <path class="littleStar" d="m64 39 3.7 10.2L78 53l-10.3 3.8L64 67l-3.7-10.2L50 53l10.3-3.8Z"/>
+    </g>
+    <path d="M31 15Q13 24 12 43m-7-9 7 10 9-8M97 95q18-9 19-28m7 9-7-10-9 8"/>
+  </svg>
+  <span>將手機向左橫放</span>
+  <small>若已鎖定直向，輕觸畫面切換橫版</small>
+</button>
+<main id="stage">
+<div id="sky"></div>
+<canvas id="aurora"></canvas>
+<canvas id="fireworks" hidden></canvas>
+<div id="scene"></div>
+<canvas id="snow"></canvas>
+<button id="wish" aria-label="輕觸星星，播放聖誕夜開場與音樂"></button>
+<section id="world">
+<div id="photos"></div>
+<h1 id="greeting" lang="en">Merry Christmas</h1>
+<button id="star" aria-label="樹頂愛心" hidden></button>
+<div id="play" hidden>
+<div class="toolbar chrome">
+<button id="closeGallery" class="round" aria-label="回到聖誕樹" title="回到聖誕樹" hidden><svg><use href="#x"/></svg></button>
+<button id="gesture" class="round" aria-label="操作說明與手勢魔法" title="操作說明與手勢魔法" aria-pressed="false"><svg><use href="#magic"/></svg></button>
+</div>
+<div id="paging" class="nav" hidden><button id="prior" class="round" aria-label="前一頁"><svg><use href="#arrow"/></svg></button><span id="pageNum"></span><button class="round" id="later" aria-label="後一頁"><svg><use href="#arrow"/></svg></button></div><div id="tip" class="chrome"></div>
+</div>
+<aside id="tracking" hidden><canvas id="skeleton" width="216" height="190"></canvas><span id="pose">尋找手掌</span></aside>
+<video id="camera" muted autoplay playsinline></video><span id="cursor" hidden></span>
+</section>
+<div id="top" class="chrome">
+<button id="skip" class="round" aria-label="略過動畫" title="略過動畫"><svg><use href="#forward"/></svg></button>
+<button class="round" id="audio" aria-label="播放音樂" aria-pressed="false"><svg><use href="#mute"/></svg></button>
+<button class="round" id="expand" aria-label="全螢幕"><svg><use href="#full"/></svg></button>
+</div>
+<div id="notice" role="status"></div>
+</main>
+<dialog autofocus id="surprises" aria-label="兩份聖誕禮物">
+  <button class="parcel" id="cardGift" aria-label="打開聖誕卡片" aria-haspopup="dialog">
+    <svg viewBox="0 0 200 205" aria-hidden="true">
+      <g transform="translate(200 0) scale(-1 1)">
+        <use href="#wrap"/>
+        <use class="topper" href="#lid"/>
+        <g class="swing"><use href="#giftTag"/>
+          <g transform="rotate(10 114 109)" stroke="#9b4552" stroke-width="2.2"><rect x="100" y="116" width="28" height="22" rx="2"/><path d="M101 118L114 128L127 118M101 136L111 126M127 136L117 126"/><path d="M114 132C100 123 112 120 114 125C118 120 127 124 114 132Z" fill="#ce4664" stroke="none"/></g>
+        </g>
+      </g>
+    </svg>
+  </button>
+  <button class="parcel" id="photoGift" aria-label="打開照片禮物" aria-haspopup="dialog">
+    <svg viewBox="0 0 200 205" aria-hidden="true">
+      <g>
+        <use href="#wrap"/>
+        <use class="topper" href="#lid"/>
+        <g class="swing"><use href="#giftTag"/>
+          <g transform="rotate(10 114 109)" stroke="#9b4552" stroke-width="2.2"><path d="M101 114H127V140H101Z M102 133L111 123L118 131L122 127L127 133M101 135H127"/><circle cx="120" cy="120" r="2" fill="#9b4552"/></g>
+        </g>
+      </g>
+    </svg>
+  </button>
+</dialog>
+<dialog autofocus id="giftViewer" aria-label="照片禮物">
+  <div id="giftBack" aria-hidden="true"><div class="print"></div></div>
+  <div id="giftSlide" aria-hidden="true"><div class="print"></div></div>
+</dialog>
+<dialog autofocus id="viewer" aria-label="回憶相框">
+<button class="round close" aria-label="關閉相框"><svg><use href="#x"/></svg></button>
+<div class="picture">
+  <div class="print"></div>
+  <div class="film" hidden><span class="film-note" role="status"></span></div>
+  <div class="legend"><p id="caption"></p><p id="note"></p><small id="date"></small></div>
+</div>
+<div class="nav"><button class="round" id="prev" aria-label="上一張"><svg><use href="#arrow"/></svg></button><span id="number" aria-live="polite"></span><button class="round" id="next" aria-label="下一張"><svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<dialog id="guide" class="paper">
+<button class="round close" aria-label="關閉說明"><svg><use href="#x"/></svg></button>
+<h2>探索星河</h2>
+<p>拖曳旋轉聖誕樹，用雙指或滾輪縮放。長按樹身或背景就能展開相簿，點左上角的 × 回到聖誕樹。</p>
+<p>點相框放大，影片會從頭播放。左右滑動切換，看完所有相框後，再點樹頂的愛心。</p>
+<label>音樂音量<input id="volume" type="range" min="0" max="100" value="65"></label><h3>手勢魔法</h3>
+<p>開啟前置鏡頭後，張開手掌展開相簿，握拳收回。伸出食指瞄準相框，捏合拇指和食指放大。左右揮動換張，張開手掌返回。</p>
+<p class="small">相機畫面僅在此裝置即時辨識，沒有錄影或上傳。</p>
+<button id="allow" class="pill">開啟手勢魔法</button>
+<button id="reset" class="link">重新播放開場</button>
+</dialog>
+<dialog id="letter" class="paper" aria-label="聖誕卡片" aria-describedby="words">
+<div class="crest"><i></i><svg><use href="#flake"/></svg><i></i></div>
+<h2>Merry Christmas</h2><p id="words"></p>
+</dialog>
+</body></html>
